@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Bootstrap</title>
+    <link rel="stylesheet" href="./lib/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="./main.css">
+</head>
+<body>
+    <header id="head">
+        <div class="navbar navbar-expand-lg">
+            <div class="container">
+                <h1>Título do site</h1>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <nav id="menu" class="collapse navbar-collapse justify-content-end">
+                    <ul class="nav nav-pills navbar-nav">
+                        <li class="nav-item">
+                            <a href="#inicio" class="nav-link active">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#produtos" class="nav-link" >Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#info" class="nav-link" >Informacões</a>
+                        </li>
+                    </ul>
+                </nav>
+                <button id="btn-check-mensagem" type="button" class="btn btn-warning">Mensagem</button>
+            </div>
+        </div>
+    </header>
+    <div class="container" data-bs-spy="scroll" data-bs-target="#head">
+        <section id="inicio" class="pt-5">
+            <h2 class="text-center mb-4">Sobre a loja</h2>
+            <nav class="nav nav-tabs pt-3 mb-4">
+                <button data-bs-toggle="tab" data-bs-target="#aba1" type="button" class="nav-link active">Sobre</button>
+                <button data-bs-toggle="tab" data-bs-target="#aba2" type="button" class="nav-link">Desenvolvedores</button>
+                <button data-bs-toggle="tab" data-bs-target="#aba3" type="button" class="nav-link">Entre em contato</button>
+            </nav>
+            <div class="tab-content">
+                <div id="aba1" class="tab-pane active show">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-md-6 mb-3 text-center">
+                            <img src="https://placehold.co/400" class="img-fluid" alt="Imagem da loja">
+                        </div>
+                        <div class="col-12 col-md-6 text-center text-md-start">
+                            <h3>Bem-vindo à nossa loja</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus perspiciatis tempora voluptas consequatur explicabo expedita eius, iste labore atque adipisci, at corporis temporibus, quo laudantium consequuntur incidunt vitae ullam nulla!
+                            </p>
+                            <button type="button" class="btn btn-primary p-2 mt-3">Saiba mais</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="aba2" class="tab-pane fade">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-md-6 mb-3 text-center">
+                            <img src="https://placehold.co/400" class="img-fluid" alt="Imagem da loja">
+                        </div>
+                        <div class="col-12 col-md-6 text-center text-md-start">
+                            <h3>Desenvolvedores</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus perspiciatis tempora voluptas consequatur explicabo expedita eius, iste labore atque adipisci, at corporis temporibus, quo laudantium consequuntur incidunt vitae ullam nulla!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div id="aba3" class="tab-pane fade">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="formulario">
+                                <form class="d-block mt-4">
+                                    <h2>Entre em contato</h2>
+                                    <label for="nome" class="form-label">Seu Nome:</label>
+                                    <input id="nome" type="text" class="form-control" required>
+                                    <label for="email" class="form-label">Seu email</label>
+                                    <input  id="email" type="email" class="form-control" required>
+                                    <label for="textarea" class="form-label">Deixe sua mensagem:</label>
+                                    <textarea id="textarea" class="form-control" placeholder="(Opcional)"></textarea>
+                                    <div class="form-check form-switch">
+                                        <label for="aceitoTermos" class="form-label">Li e concordo com os termos do site</label>
+                                        <input type="checkbox" id="aceitoTermos" class="form-check-input" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-success mt-2">Enviar</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="produtos">
+            <h2 class="mb-5">Produtos</h2>
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="card mb-3">
+                        <!-- <div class="card-header">cabebeçalho</div> -->
+                        <img src="https://placehold.co/180" alt="">
+                        <div class="card-body">
+                            <h3 class="card-title">Produto tal</h3>
+                            <h5 class="card-subtitle">Valor tal</h5>
+                            <p class="card-text">frete grátis</p>
+                            <button type="button" class="btn btn-success">+ Adicionar ao carrinho</button>
+                        </div>
+                        <footer class="card-footer"></footer>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="card mb-3">
+                        <!-- <div class="card-header">cabebeçalho</div> -->
+                        <img src="https://placehold.co/180" alt="">
+                        <div class="card-body">
+                            <h3 class="card-title">Produto tal</h3>
+                            <h5 class="card-subtitle">Valor tal</h5>
+                            <p class="card-text">frete grátis</p>
+                            <button type="button" class="btn btn-success">+ Adicionar ao carrinho</button>
+                        </div>
+                        <footer class="card-footer"></footer>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="card mb-3">
+                        <!-- <div class="card-header">cabebeçalho</div> -->
+                        <img src="https://placehold.co/180" alt="">
+                        <div class="card-body">
+                            <h3 class="card-title">Produto tal</h3>
+                            <h5 class="card-subtitle">Valor tal</h5>
+                            <p class="card-text">frete grátis</p>
+                            <button type="button" class="btn btn-success">+ Adicionar ao carrinho</button>
+                        </div>
+                        <footer class="card-footer"></footer>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="card mb-3">
+                        <!-- <div class="card-header">cabebeçalho</div> -->
+                        <img src="https://placehold.co/180" alt="">
+                        <div class="card-body">
+                            <h3 class="card-title">Produto tal</h3>
+                            <h5 class="card-subtitle">Valor tal</h5>
+                            <p class="card-text">frete grátis</p>
+                            <button type="button" class="btn btn-success">+ Adicionar ao carrinho</button>
+                        </div>
+                        <footer class="card-footer"></footer>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="card mb-3">
+                        <!-- <div class="card-header">cabebeçalho</div> -->
+                        <img src="https://placehold.co/180" alt="">
+                        <div class="card-body">
+                            <h3 class="card-title">Produto tal</h3>
+                            <h5 class="card-subtitle">Valor tal</h5>
+                            <p class="card-text">frete grátis</p>
+                            <button type="button" class="btn btn-success">+ Adicionar ao carrinho</button>
+                        </div>
+                        <footer class="card-footer"></footer>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="card mb-3">
+                        <!-- <div class="card-header">cabebeçalho</div> -->
+                        <img src="https://placehold.co/180" alt="">
+                        <div class="card-body">
+                            <h3 class="card-title">Produto tal</h3>
+                            <h5 class="card-subtitle">Valor tal</h5>
+                            <p class="card-text">frete grátis</p>
+                            <button type="button" class="btn btn-success">+ Adicionar ao carrinho</button>
+                        </div>
+                        <footer class="card-footer"></footer>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="info">
+            <h2>Informacões (carousel)</h2>
+            <div class="container">
+                <div id="carousel-first" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="./imagens/img1.webp" alt="paisagem" class="d-block w-100">
+                            <div class="carousel-caption">
+                                <h2>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iusto qui ea itaque delectus repellat iure, obcaecati soluta fugit et adipisci numquam deleniti minus molestiae voluptate atque fuga architecto possimus optio.</h2>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="./imagens/img2.jpg" alt="castelo" class="d-block w-100">
+                            <div class="carousel-caption">
+                                <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur cum numquam commodi dolorem dolores optio ipsa saepe distinctio id labore nam quam voluptates dolore, corrupti debitis culpa asperiores! Nihil, assumenda.</h2>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="./imagens/img3.webp" alt="cristo-redentor" class="d-block w-100">
+                            <div class="carousel-caption">
+                                <h2>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloremque cum saepe tempora fuga, sequi esse dolores, culpa ea voluptatibus nihil temporibus, optio harum. Vitae totam nam ipsam, quibusdam quos veniam?</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" data-bs-slide="prev" data-bs-target="#carousel-first" class="carousel-control-prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button type="button" data-bs-slide="next" data-bs-target="#carousel-first" class="carousel-control-next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <div class="toast-container position-fixed top-0 end-0 bottom-0 mt-5 p-3">
+            <div id="mensagem-alerta" class="toast" data-bs-autohide="false">
+                <div class="toast-header">
+                    <strong>Importante</strong>
+                </div>
+                <div class="toast-body">
+                    <p>
+                        Você tem 1 mensagem não lida
+                    </p>
+                    <div>
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="toast">Descartar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Título do site</h5>
+                    <p>
+                        Loja focada em esqueletos de site. Adição de bootstrap responsivo.
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#inicio" class="text-light text-decoration-none">Início</a></li>
+                        <li><a href="#produtos" class="text-light text-decoration-none">Produtos</a></li>
+                        <li><a href="#info" class="text-light text-decoration-none">Informações</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Contato</h5>
+                    <p>Email: contato@site.com</p>
+                    <p>Telefone: (11) 912345678</p>
+                </div>
+            </div>
+            <hr class="border-light">
+            <div class="text-center">
+                <small>&copy; 2026 Título do site - Todos os direitos reservados</small>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="./lib/bootstrap.bundle.min.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
